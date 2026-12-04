@@ -1,4 +1,4 @@
-// Bitcoin Prediction Price Tomorrow — make.fun entry.
+// Bitcoin Prediction Price Tomorrow - make.fun entry.
 //
 // Writes one short Bitcoin price forecast for the close of 6 December
 // to $MAKEFUN_OUTPUT_DIR/entry.txt (falls back to ./output/entry.txt
